@@ -5,7 +5,7 @@ The backend and the frontend are deployed separately, so both are publicly reach
 ## 1. Backend on Render (free)
 
 1. Sign in at https://render.com with GitHub.
-2. Choose New, then Web Service, and connect the repository `plp-capstone-data-analytics-fidelmah-mbondo`.
+2. Choose New, then Web Service, and connect the repository `plp-capstone-c-fidelmah-mbondo`.
 3. Use these settings (they are also in `render.yaml`):
    - Runtime: Python 3
    - Build command: `pip install -r app/requirements.txt`
