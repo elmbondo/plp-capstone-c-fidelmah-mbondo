@@ -8,9 +8,10 @@ PLP Data Analytics Capstone, solo project. An end-to-end analysis of World Bank 
 
 | What | Link |
 |---|---|
+| Google docs | **https://docs.google.com/document/d/1TQQV6iQvi7DYv_8obgi60yTZIAM13tmG-6SxIA0lTTA/edit?usp=sharing** |
 | Web app (frontend) | **https://child-survival-africa.streamlit.app/** |
 | API (backend) | **https://child-survival-africa-api.onrender.com** (interactive docs at `/docs`) |
-| Looker Studio dashboard | https://datastudio.google.com/reporting/9f79e4a5-4f46-4e9f-9241-c26a40822ffd |
+| Looker Studio dashboard | **https://datastudio.google.com/reporting/9f79e4a5-4f46-4e9f-9241-c26a40822ffd** |
 
 ## Business problem
 
