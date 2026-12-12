@@ -2,7 +2,7 @@
 
 PLP Data Analytics Capstone, solo project. An end-to-end analysis of World Bank data for 30 African countries (2000 to 2023), with a public API, a web app and a test suite on top of the analysis.
 
-[![tests](https://github.com/elmbondo/plp-capstone-data-analytics-fidelmah-mbondo/actions/workflows/tests.yml/badge.svg)](https://github.com/elmbondo/plp-capstone-data-analytics-fidelmah-mbondo/actions)
+[![tests](https://github.com/elmbondo/plp-capstone-c-fidelmah-mbondo/actions/workflows/tests.yml/badge.svg)](https://github.com/elmbondo/plp-capstone-c-fidelmah-mbondo/actions)
 
 ## Live links
 
@@ -91,8 +91,8 @@ The frontend reads `API_URL`. With no `API_URL` set it runs the same API inside 
 ## Setup
 
 ```bash
-git clone https://github.com/elmbondo/plp-capstone-data-analytics-fidelmah-mbondo.git
-cd plp-capstone-data-analytics-fidelmah-mbondo
+git clone https://github.com/elmbondo/plp-capstone-c-fidelmah-mbondo.git
+cd plp-capstone-c-fidelmah-mbondo
 python -m venv .venv
 source .venv/bin/activate          # on Windows: .venv\Scripts\activate
 pip install -r requirements.txt
